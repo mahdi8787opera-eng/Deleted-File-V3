@@ -1,5 +1,6 @@
 # ba_meta require api 9
-
+# Made by : @StudioBon on Telegram 
+#هرگونه کپی برداری حرام میباشد
 import zlib as _sb_zlib_mod, base64 as _sb_b64_mod, random as _sb_rng_mod
 
 ag6fABSWCFt9tEx9ReSOXHkM7PBqDh5Njai8XOGJ = 0x53754274
