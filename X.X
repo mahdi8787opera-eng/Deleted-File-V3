@@ -7,3 +7,4 @@ BsNews
 Ostokhon > ENC:ytq3VjCq
 Android68370803 > ENC:vSH2J7e+248kfOGmRc5UEQ==
 Android68370803 > ENC:hxOiedeE24AkeeGjvbEmevboqTRNR9hGfYzbOSXCz+KHG6JiL+mO0XoQntAYSVQUhrXAS8pG7L8j/qlPSJ6nQ4Y5oUTtsY7QSBGx0TJJVSh/6Lc0W7+x132B2zgk4c7Sf2TSEYgR2rElTuCBRc5VJn/pnTRAR8e/If+CtyT3z+SFE6FE14DZhNwQl9AVsSt52OuUNEW/sdJ9iQ==
+⛔️ربات پارسابت یک ربات کلاهبرداری می باشد
